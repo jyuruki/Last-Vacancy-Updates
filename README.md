@@ -1,6 +1,10 @@
-# Last Vacancy for Windows
+# Briar Bay for Windows
 
 [Download the Windows launcher](https://github.com/jyuruki/Last-Vacancy-Updates/releases/latest/download/LastVacancyLauncher.exe)
+
+Briar Bay is home to **Last Vacancy** and **Bellgrave**. Press **E** at the Impossible Door in your house and walk into the Long Hall. Take the red motel door for zombie survival or the blue sword gate for a dungeon crawl. If you get turned around, a Home door leads back to town.
+
+**Coming from Last Vacancy?** Keep your installed game and saves. The title changed with 0.63.0. Your launcher still works and the filename stays `LastVacancyLauncher.exe`. Download it again if you'd like the new title on the launcher too.
 
 Save the EXE somewhere convenient and open it. The first install downloads the game. Select **Play** when it finishes. No GitHub account is needed. Windows may identify this independent launcher as an unknown publisher. Get it directly from this repository.
 
